@@ -1,0 +1,40 @@
+:root {
+  --text: #1a1a1a;
+  --bg: #f4f4f4; /* Raw paper color */
+  --border: #000000;
+  --accent: #2563eb; /* A clean blue instead of purple */
+  
+  --sans: system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', monospace;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 800px;
+  min-height: 100vh;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  background: #ffffff;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: 3rem; border-bottom: 2px solid #000; padding-bottom: 10px; }

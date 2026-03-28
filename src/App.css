@@ -1,0 +1,126 @@
+/* 1. Global Reset to occupy whole page */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+/* 2. Full Width Container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 0; /* Vertical padding only */
+  display: flex;
+  flex-direction: column;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.home-nav {
+  text-align: center;
+  font-family: monospace;
+  font-size: 14px;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.nav-home-btn {
+  border: 1px solid #000;
+  padding: 4px 10px;
+  background: transparent;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* 3. Product Grid that fills the width */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  width: 100%;
+  padding: 0 40px;
+}
+
+.product-card {
+  border: 0;
+  padding: 20px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%; /* Occupation of the full card width */
+  max-width: 400px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.price-tag {
+  font-family: monospace;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #000;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: monospace;
+  font-weight: bold;
+}
+
+/* 4. Cart & Form Centering */
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  max-width: 500px;
+  margin: 0 auto 10px;
+}
+
+.qty {
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto 60px;
+}
+
+.form input,
+.form textarea {
+  border: 1px solid #000;
+  padding: 12px;
+  background: transparent;
+}
+
+.buy-btn {
+  background: #000;
+  color: #fff;
+  font-size: 1.2rem;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #000;
+  margin: 60px 0;
+  width: 100%;
+}
